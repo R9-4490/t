@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شبكة الدردشة والمجموعات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ------------------ تسجيل الدخول ------------------ -->
+<div id="login-section">
+  <h2>تسجيل الدخول / إنشاء حساب</h2>
+  <input type="email" id="email" placeholder="الإيميل"><br>
+  <input type="password" id="password" placeholder="كلمة المرور"><br>
+  <button id="login-btn">تسجيل الدخول</button>
+  <button id="signup-btn">إنشاء حساب</button>
+</div>
+
+<!-- ------------------ واجهة التطبيق بعد تسجيل الدخول ------------------ -->
+<div id="app-section" style="display:none;">
+  <!-- بيانات المستخدم -->
+  <div id="user-info">
+    <img id="user-photo" src="" alt="صورة المستخدم">
+    <span id="user-name"></span>
+    <button id="logout-btn">تسجيل الخروج</button>
+  </div>
+
+  <!-- خانة البحث والمتابعة -->
+  <div id="search-section">
+    <input type="text" id="search-input" placeholder="ابحث عن مستخدمين...">
+    <div id="search-results"></div>
+  </div>
+
+  <!-- قائمة الأصدقاء / المتابعين -->
+  <div id="friends-section">
+    <h3>الأصدقاء</h3>
+    <div id="friends-list"></div>
+  </div>
+
+  <!-- الشات الخاص -->
+  <div id="chat-section">
+    <div id="chat-window"></div>
+    <input type="text" id="message-input" placeholder="اكتب رسالتك هنا...">
+    <button id="send-btn">إرسال</button>
+    <input type="file" id="image-input" accept="image/*"><br>
+    <button id="record-btn">تسجيل صوت</button>
+    <button id="stop-btn" disabled>إيقاف التسجيل</button>
+  </div>
+
+  <!-- إنشاء المجموعات -->
+  <div id="groups-section">
+    <h3>المجموعات</h3>
+    <input type="text" id="group-name" placeholder="اسم المجموعة">
+    <button id="create-group-btn">إنشاء مجموعة</button>
+    <div id="groups-list"></div>
+  </div>
+
+  <!-- رفع الستوري -->
+  <div id="story-section">
+    <input type="file" id="story-input" accept="image/*,video/*">
+    <div id="stories-list"></div>
+  </div>
+
+  <!-- لوحة الأدمن -->
+  <div id="admin-section">
+    <h3>لوحة الأدمن</h3>
+    <input type="text" id="broadcast-input" placeholder="اكتب رسالة جماعية">
+    <button id="broadcast-btn">إرسال للجميع</button>
+  </div>
+</div>
+
+<!-- ------------------ Firebase SDK + ملفات JS ------------------ -->
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-storage.js"></script>
+<script src="firebaseConfig.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

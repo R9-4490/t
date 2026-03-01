@@ -1,0 +1,21 @@
+/* ------------------ عام ------------------ */
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#121212; color:#fff; }
+input, button { padding:10px; margin:5px; border-radius:8px; border:none; outline:none; }
+button { cursor:pointer; background:#1e88e5; color:#fff; transition:.2s; }
+button:hover { background:#1565c0; }
+#login-section, #app-section { padding:20px; }
+
+/* ------------------ الشات ------------------ */
+#chat-window { height:300px; overflow-y:auto; border:1px solid #444; padding:10px; border-radius:12px; background-size:cover; background-position:center; }
+.message { padding:8px 12px; border-radius:20px; max-width:70%; margin-bottom:10px; word-wrap:break-word; }
+.message.self { align-self:flex-end; color:#fff; }
+.message.friend { align-self:flex-start; color:#fff; }
+
+/* ------------------ القصص / ستوري ------------------ */
+.story, .story img { width:60px; height:60px; border-radius:50%; border:2px solid #1e88e5; object-fit:cover; margin:5px; cursor:pointer; }
+
+/* ------------------ البحث والمتابعة ------------------ */
+#search-results, #friends-list, #groups-list, #stories-list { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
+
+/* ------------------ لوحة الأدمن ------------------ */
+#admin-section { margin-top:20px; border-top:1px solid #555; padding-top:20px; background:#1c1c1c; border-radius:12px; }
